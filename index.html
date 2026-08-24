@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Family Focus North East CIC | Therapeutic Support for Families & Professionals</title>
+    <meta name="description" content="Family Focus North East CIC provides compassionate, systemic and relational therapeutic support for families, children and professionals across the North East of England.">
+    <meta name="keywords" content="family therapy North East, systemic therapy, relational support, child therapy, professional consultation, Family Focus North East CIC">
+    <meta name="author" content="Family Focus North East CIC">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://familyfocusnortheast.org/">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Family Focus North East CIC">
+    <meta property="og:title" content="Family Focus North East CIC | Therapeutic Support for Families & Professionals">
+    <meta property="og:description" content="Compassionate, systemic and relational therapeutic support for families, children and professionals across the North East.">
+    <meta property="og:url" content="https://familyfocusnortheast.org/">
+    <meta property="og:locale" content="en_GB">
+    
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Family Focus North East CIC | Therapeutic Support">
+    <meta name="twitter:description" content="Compassionate, systemic and relational therapeutic support for families, children and professionals across the North East.">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Family Focus North East CIC",
+      "url": "https://familyfocusnortheast.org/",
+      "description": "Therapeutic, systemic and relational support for families, children and professionals across the North East of England.",
+      "email": "familyfocus2026@gmail.com",
+      "areaServed": {
+        "@type": "Place",
+        "name": "North East England"
+      }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Family Focus North East CIC",
+      "description": "Compassionate systemic and relational therapeutic support for families, children and professionals.",
+      "url": "https://familyfocusnortheast.org/",
+      "email": "familyfocus2026@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "North East",
+        "addressCountry": "GB"
+      },
+      "areaServed": "North East England"
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary: #5a7a6d;
+            --accent: #a8c4a0;
+            --soft-green: #8fa88a;
+            --warm: #e8d5c0;
+            --neutral: #f8f5f0;
+            --text: #3f3a35;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background-color: var(--neutral);
+        }
+        
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.4rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        
+        .logo-img {
+            height: 65px;
+            width: 65px;
+            border-radius: 12px;
+            object-fit: contain;
+        }
+        
+        .logo-text {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .enquiry-btn {
+            background: var(--primary);
+            color: white;
+            padding: 0.85rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .enquiry-btn:hover {
+            background: #4a6659;
+            transform: translateY(-2px);
+        }
+
+        .quick-links-bar {
+            background: white;
+            border-top: 1px solid #eee;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        
+        .quick-links-bar.collapsed {
+            max-height: 68px;
+        }
+        
+        .quick-links-header {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+        
+        .quick-links-title {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+        
+        .toggle-arrow {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .quick-links-bar.collapsed .toggle-arrow {
+            transform: rotate(180deg);
+        }
+        
+        .quick-links {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem 2rem;
+            display: flex;
+            gap: 1.4rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .quick-links a {
+            background: white;
+            color: var(--primary);
+            padding: 0.75rem 1.6rem;
+            border: 2px solid var(--accent);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        
+        .quick-links a:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--soft-green), #6b8e7f);
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3.6rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.1;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 650px;
+            margin-bottom: 2.5rem;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 1.1rem 2.2rem;
+            border-radius: 50px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: white;
+            color: var(--primary);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 3px solid white;
+        }
+        
+        .section {
+            padding: 7rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            font-size: 2.6rem;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: var(--primary);
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 3rem;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-12px);
+        }
+        
+        .card h3 {
+            margin-bottom: 1.2rem;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+        
+        .content-page {
+            display: none;
+        }
+        
+        .content-page.active {
+            display: block;
+        }
+        
+        .why-box {
+            background: white;
+            padding: 2.8rem 2rem;
+            border-radius: 28px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.07);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .why-box:hover {
+            transform: translateY(-10px);
+        }
+        
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        footer {
+            background: #2f3a2f;
+            color: #d4d4c9;
+            padding: 4rem 2rem 2.5rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+        }
+        
+        .footer-col h4 {
+            color: var(--accent);
+            margin-bottom: 1.2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.8rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-weight: 500;
+        }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 1.1rem;
+            border: 2px solid #ddd;
+            border-radius: 14px;
+            font-size: 1rem;
+        }
+        
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.7rem;
+            }
+            .section {
+                padding: 5rem 1.5rem;
+            }
+            .quick-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Family Focus North East CIC | Therapeutic Support for Families & Professionals</title>
+    <meta name="description" content="Family Focus North East CIC provides compassionate, systemic and relational therapeutic support for families, children and professionals across the North East of England.">
+    <meta name="keywords" content="family therapy North East, systemic therapy, relational support, child therapy, professional consultation, Family Focus North East CIC">
+    <meta name="author" content="Family Focus North East CIC">
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://familyfocusnortheast.org/">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Family Focus North East CIC">
+    <meta property="og:title" content="Family Focus North East CIC | Therapeutic Support for Families & Professionals">
+    <meta property="og:description" content="Compassionate, systemic and relational therapeutic support for families, children and professionals across the North East.">
+    <meta property="og:url" content="https://familyfocusnortheast.org/">
+    <meta property="og:locale" content="en_GB">
+    
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Family Focus North East CIC | Therapeutic Support">
+    <meta name="twitter:description" content="Compassionate, systemic and relational therapeutic support for families, children and professionals across the North East.">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Family Focus North East CIC",
+      "url": "https://familyfocusnortheast.org/",
+      "description": "Therapeutic, systemic and relational support for families, children and professionals across the North East of England.",
+      "email": "familyfocus2026@gmail.com",
+      "areaServed": {
+        "@type": "Place",
+        "name": "North East England"
+      }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Family Focus North East CIC",
+      "description": "Compassionate systemic and relational therapeutic support for families, children and professionals.",
+      "url": "https://familyfocusnortheast.org/",
+      "email": "familyfocus2026@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "North East",
+        "addressCountry": "GB"
+      },
+      "areaServed": "North East England"
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary: #5a7a6d;
+            --accent: #a8c4a0;
+            --soft-green: #8fa88a;
+            --warm: #e8d5c0;
+            --neutral: #f8f5f0;
+            --text: #3f3a35;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background-color: var(--neutral);
+        }
+        
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.4rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        
+        .logo-img {
+            height: 65px;
+            width: 65px;
+            border-radius: 12px;
+            object-fit: contain;
+        }
+        
+        .logo-text {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .enquiry-btn {
+            background: var(--primary);
+            color: white;
+            padding: 0.85rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .enquiry-btn:hover {
+            background: #4a6659;
+            transform: translateY(-2px);
+        }
+
+        .quick-links-bar {
+            background: white;
+            border-top: 1px solid #eee;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        
+        .quick-links-bar.collapsed {
+            max-height: 68px;
+        }
+        
+        .quick-links-header {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+        }
+        
+        .quick-links-title {
+            font-weight: 600;
+            color: var(--primary);
+            font-size: 1.1rem;
+        }
+        
+        .toggle-arrow {
+            font-size: 1.5rem;
+            transition: transform 0.3s ease;
+        }
+        
+        .quick-links-bar.collapsed .toggle-arrow {
+            transform: rotate(180deg);
+        }
+        
+        .quick-links {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem 2rem;
+            display: flex;
+            gap: 1.4rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .quick-links a {
+            background: white;
+            color: var(--primary);
+            padding: 0.75rem 1.6rem;
+            border: 2px solid var(--accent);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        
+        .quick-links a:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, var(--soft-green), #6b8e7f);
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3.6rem;
+            margin-bottom: 1.2rem;
+            line-height: 1.1;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 650px;
+            margin-bottom: 2.5rem;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 1.1rem 2.2rem;
+            border-radius: 50px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: white;
+            color: var(--primary);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 3px solid white;
+        }
+        
+        .section {
+            padding: 7rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            font-size: 2.6rem;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: var(--primary);
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 3rem;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-12px);
+        }
+        
+        .card h3 {
+            margin-bottom: 1.2rem;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+        
+        .content-page {
+            display: none;
+        }
+        
+        .content-page.active {
+            display: block;
+        }
+        
+        .why-box {
+            background: white;
+            padding: 2.8rem 2rem;
+            border-radius: 28px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.07);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .why-box:hover {
+            transform: translateY(-10px);
+        }
+        
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        footer {
+            background: #2f3a2f;
+            color: #d4d4c9;
+            padding: 4rem 2rem 2.5rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+        }
+        
+        .footer-col h4 {
+            color: var(--accent);
+            margin-bottom: 1.2rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.8rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-weight: 500;
+        }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 1.1rem;
+            border: 2px solid #ddd;
+            border-radius: 14px;
+            font-size: 1rem;
+        }
+        
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.7rem;
+            }
+            .section {
+                padding: 5rem 1.5rem;
+            }
+            .quick-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+        
+        .welcome-text {
+            font-size: 1.3rem;
+            max-width: 720px;
+            margin: 0 auto 4rem;
+            text-align: center;
+        }
+        
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        
+        .welcome-text {
+            font-size: 1.3rem;
+            max-width: 720px;
+            margin: 0 auto 4rem;
+            text-align: center;
+        }
+        
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            white-space: nowrap;
+            border: 0;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <div class="logo-container">
+                <img src="logo.jpg" alt="Family Focus North East CIC logo" class="logo-img" width="65" height="65">
+                <a href="#" onclick="navigateTo('home')" style="text-decoration: none;" aria-label="Family Focus North East CIC - Home">
+                    <span class="logo-text">Family Focus</span>
+                </a>
+            </div>
+            <a href="#" onclick="navigateTo('contact')" class="enquiry-btn" aria-label="Make an enquiry">Make an Enquiry</a>
+        </nav>
+        
+        <div id="quick-links-bar" class="quick-links-bar" role="navigation" aria-label="Quick options">
+            <div class="quick-links-header" onclick="toggleQuickLinks()" role="button" aria-expanded="true" aria-controls="quick-links-content" tabindex="0">
+                <div class="quick-links-title">Options</div>
+                <span class="toggle-arrow" aria-hidden="true">▼</span>
+            </div>
+            <div class="quick-links" id="quick-links-content">
+                <a href="#home" onclick="navigateTo('home'); toggleQuickLinks()">Home</a>
+                <a href="#about" onclick="navigateTo('about'); toggleQuickLinks()">About Us</a>
+                <a href="#services" onclick="navigateTo('services'); toggleQuickLinks()">Services</a>
+                <a href="#blog" onclick="navigateTo('blog'); toggleQuickLinks()">Blog</a>
+                <a href="#contact" onclick="navigateTo('contact'); toggleQuickLinks()">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <div id="home" class="content-page active" role="region" aria-labelledby="home-heading">
+            <section class="hero" aria-label="Introduction">
+                <div class="hero-content">
+                    <h1 id="home-heading">Family Focus North East CIC</h1>
+                    <p>Therapeutic, systemic and relational support for families, children and professionals across the North East.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" onclick="navigateTo('services')" class="btn btn-primary">Find Support</a>
+                        <a href="#contact" onclick="navigateTo('contact')" class="btn btn-secondary">Make an Enquiry</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" style="background: white;" aria-labelledby="welcome-heading">
+                <div class="page-container">
+                    <h2 id="welcome-heading" class="section-title" style="color: #3f3a35;">Welcome to Family Focus</h2>
+                    <p class="welcome-text">
+                        We support families, children and professionals through compassionate, evidence-informed therapeutic approaches. 
+                        Our work focuses on relationships, connection and helping people navigate challenges together.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section" style="background: #f8f5f0;" aria-labelledby="who-we-support-heading">
+                <div class="page-container">
+                    <h2 id="who-we-support-heading" class="section-title">Who We Support</h2>
+                    <div class="card-grid">
+                        <article class="card">
+                            <h3>Families &amp; Children</h3>
+                            <p>Therapeutic support and relationship-focused work to help you through challenges.</p>
+                        </article>
+                        <article class="card">
+                            <h3>Professionals</h3>
+                            <p>Consultation, training, reflective support and group work.</p>
+                        </article>
+                        <article class="card">
+                            <h3>Groups &amp; Workshops</h3>
+                            <p>Upcoming opportunities and community learning spaces.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" aria-labelledby="why-heading">
+                <div class="page-container">
+                    <h2 id="why-heading" class="section-title">Why Family Focus</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem;">
+                        <article class="why-box">
+                            <h3 style="color: var(--primary); margin-bottom: 1.4rem; font-size: 1.55rem;">Systemic Thinking</h3>
+                            <p>We understand people within the context of their relationships, families and wider systems.</p>
+                        </article>
+                        <article class="why-box">
+                            <h3 style="color: var(--primary); margin-bottom: 1.4rem; font-size: 1.55rem;">Relational Practice</h3>
+                            <p>Safe, trusting relationships are at the heart of meaningful change.</p>
+                        </article>
+                        <article class="why-box">
+                            <h3 style="color: var(--primary); margin-bottom: 1.4rem; font-size: 1.55rem;">Compassionate Support</h3>
+                            <p>Non-judgemental, inclusive support tailored to your unique situation.</p>
+                        </article>
+                    </div>
+                    
+                    <div style="text-align: center; margin-top: 5rem;">
+                        <p style="font-size: 1.4rem; margin-bottom: 2rem;">Not sure what support you need?</p>
+                        <a href="#contact" onclick="navigateTo('contact')" class="btn btn-primary" style="font-size: 1.25rem; padding: 1.2rem 3rem;">Send us a message</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ABOUT -->
+        <div id="about" class="content-page" role="region" aria-labelledby="about-heading">
+            <section class="section">
+                <div class="page-container">
+                    <h1 id="about-heading" class="section-title">About Us</h1>
+                    
+                    <h2 style="margin: 3.5rem 0 2rem; color: var(--primary);">Our Story</h2>
+                    <p style="font-size: 1.25rem; max-width: 820px; margin-bottom: 4rem;">
+                        Family Focus North East CIC was founded with a deep belief that meaningful change happens in the context of safe relationships. 
+                        We exist to provide accessible, high-quality therapeutic support to families, children, and the professionals who work with them across the North East.
+                    </p>
+                    
+                    <h2 style="margin: 3.5rem 0 2rem; color: var(--primary);">Our Approach</h2>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 4rem;">
+                        <article>
+                            <h3>Systemic Approach</h3>
+                            <p>We look at people within the context of their relationships, families and wider systems.</p>
+                        </article>
+                        <article>
+                            <h3>Relational Approach</h3>
+                            <p>We believe safe, trusting relationships are central to meaningful change.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- SERVICES -->
+        <div id="services" class="content-page" role="region" aria-labelledby="services-heading">
+            <section class="section">
+                <div class="page-container">
+                    <h1 id="services-heading" class="section-title">Our Services</h1>
+                    
+                    <div class="card-grid" style="margin-bottom: 5rem;">
+                        <article class="card" onclick="showServiceDetail(1)" role="button" tabindex="0" aria-label="Learn more about Family Support">
+                            <h3>Family Support</h3>
+                            <p>Therapeutic support for families and children facing challenges.</p>
+                        </article>
+                        <article class="card" onclick="showServiceDetail(2)" role="button" tabindex="0" aria-label="Learn more about Therapeutic Support">
+                            <h3>Therapeutic Support</h3>
+                            <p>Individual and family work informed by relational and systemic therapeutic approaches</p>
+                        </article>
+                        <article class="card" onclick="showServiceDetail(3)" role="button" tabindex="0" aria-label="Learn more about Professional Support">
+                            <h3>Professional Support</h3>
+                            <p>Consultation, training and reflective practice for schools and organisations.</p>
+                        </article>
+                    </div>
+                    
+                    <div id="service-detail" style="display:none; background:white; padding:3rem; border-radius:28px; margin-top:2rem; box-shadow: 0 15px 40px rgba(0,0,0,0.1);" aria-live="polite">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- BLOG -->
+        <div id="blog" class="content-page" role="region" aria-labelledby="blog-heading">
+            <section class="section">
+                <div class="page-container">
+                    <h1 id="blog-heading" class="section-title">Our Blog</h1>
+                    <p style="text-align: center; font-size: 1.3rem; max-width: 700px; margin: 4rem auto; color: #666;">
+                        Our knowledge hub is growing. New articles on parenting, relationships, emotional wellbeing, and professional resources will appear here soon.
+                    </p>
+                </div>
+            </section>
+        </div>
+
+        <!-- CONTACT -->
+        <div id="contact" class="content-page" role="region" aria-labelledby="contact-heading">
+            <section class="section" style="background: #f8f5f0;">
+                <div class="page-container">
+                    <h1 id="contact-heading" class="section-title">Get In Touch</h1>
+                    <p style="text-align: center; font-size: 1.35rem; max-width: 720px; margin: 0 auto 4rem;">
+                        If you’re unsure what support would be right for you, please contact us. We’re happy to talk through your needs.
+                    </p>
+                    
+                    <form id="contact-form" action="https://formspree.io/f/xykrryrz" method="POST" style="max-width: 720px; margin: 0 auto; background: white; padding: 3.5rem; border-radius: 28px; box-shadow: 0 15px 40px rgba(0,0,0,0.08);" aria-label="Contact form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="preferred">Preferred Name (optional)</label>
+                            <input type="text" id="preferred" name="preferred">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="who">Who is this enquiry about?</label>
+                            <select id="who" name="who" required>
+                                <option value="">Please select...</option>
+                                <option value="myself">Myself</option>
+                                <option value="child">My child / family</option>
+                                <option value="professional">Professional enquiry</option>
+                                <option value="training">Training / workshop</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="7" required></textarea>
+                        </div>
+                        <p style="font-size: 0.95rem; margin-bottom: 2rem;">
+                            <input type="checkbox" id="consent" name="consent" required> 
+                            <label for="consent" style="display:inline; font-weight:normal;">I consent to Family Focus North East CIC storing my details to respond to my enquiry.</label>
+                        </p>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1.3rem;">Send Message</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Family Focus North East CIC</h4>
+                <p>Therapeutic support across the North East.</p>
+                <p><strong>Email:</strong> <a href="mailto:familyfocus2026@gmail.com" style="color:inherit;">familyfocus2026@gmail.com</a></p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 4rem; font-size: 0.95rem; opacity: 0.8;">
+            © 2026 Family Focus North East CIC. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const pageSEO = {
+            home: {
+                title: "Family Focus North East CIC | Therapeutic Support for Families & Professionals",
+                description: "Family Focus North East CIC provides compassionate, systemic and relational therapeutic support for families, children and professionals across the North East of England.",
+                canonical: "https://familyfocusnortheast.org/"
+            },
+            about: {
+                title: "About Us | Family Focus North East CIC – Our Story & Approach",
+                description: "Learn about Family Focus North East CIC – our story, systemic and relational approach, and commitment to supporting families and professionals across the North East.",
+                canonical: "https://familyfocusnortheast.org/#about"
+            },
+            services: {
+                title: "Our Services | Family Support, Therapy & Professional Training",
+                description: "Explore Family Focus North East CIC services: family support, therapeutic work, professional consultation, training and reflective practice across the North East.",
+                canonical: "https://familyfocusnortheast.org/#services"
+            },
+            blog: {
+                title: "Blog | Family Focus North East CIC – Parenting, Relationships & Wellbeing",
+                description: "Articles and resources from Family Focus North East CIC on parenting, relationships, emotional wellbeing and professional practice.",
+                canonical: "https://familyfocusnortheast.org/#blog"
+            },
+            contact: {
+                title: "Contact Us | Get in Touch with Family Focus North East CIC",
+                description: "Contact Family Focus North East CIC for family therapy, professional support or training enquiries. We are happy to talk through your needs.",
+                canonical: "https://familyfocusnortheast.org/#contact"
+            }
+        };
+
+        function updateSEO(page) {
+            const data = pageSEO[page] || pageSEO.home;
+            document.title = data.title;
+            
+            let metaDesc = document.querySelector('meta[name="description"]');
+            if (metaDesc) metaDesc.setAttribute('content', data.description);
+            
+            let canonical = document.querySelector('link[rel="canonical"]');
+            if (canonical) canonical.setAttribute('href', data.canonical);
+            
+            let ogTitle = document.querySelector('meta[property="og:title"]');
+            if (ogTitle) ogTitle.setAttribute('content', data.title);
+            let ogDesc = document.querySelector('meta[property="og:description"]');
+            if (ogDesc) ogDesc.setAttribute('content', data.description);
+            let ogUrl = document.querySelector('meta[property="og:url"]');
+            if (ogUrl) ogUrl.setAttribute('content', data.canonical);
+            
+            let twTitle = document.querySelector('meta[name="twitter:title"]');
+            if (twTitle) twTitle.setAttribute('content', data.title);
+            let twDesc = document.querySelector('meta[name="twitter:description"]');
+            if (twDesc) twDesc.setAttribute('content', data.description);
+        }
+
+        function navigateTo(page) {
+            document.querySelectorAll('.content-page').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.getElementById(page).classList.add('active');
+            updateSEO(page);
+            history.replaceState(null, '', '#' + page);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function toggleQuickLinks() {
+            const bar = document.getElementById('quick-links-bar');
+            const header = bar.querySelector('.quick-links-header');
+            const isCollapsed = bar.classList.toggle('collapsed');
+            header.setAttribute('aria-expanded', !isCollapsed);
+        }
+        
+        function showServiceDetail(id) {
+            const detail = document.getElementById('service-detail');
+            let html = '';
+            
+            if (id === 1) {
+                html = `
+                    <h2>Family Support</h2>
+                    <p><strong>For:</strong> Families and children experiencing difficulties.</p>
+                    <h3 style="margin: 2rem 0 1rem;">What support might look like</h3>
+                    <ul style="margin: 1rem 0; padding-left: 1.5rem; line-height: 1.9;">
+                        <li>Family therapy sessions</li>
+                        <li>Parent-child relationship work</li>
+                        <li>Support through life transitions</li>
+                    </ul>
+                    <p>We will talk with you about your situation and agree together how best to help.</p>
+                    <button onclick="this.parentElement.style.display='none'" class="btn btn-primary" style="margin-top:2rem;">Close</button>
+                `;
+            } else if (id === 2) {
+                html = `
+                    <h2>Therapeutic Support</h2>
+                    <p>Individual and family work informed by relational and systemic therapeutic approaches</p>
+                    <button onclick="this.parentElement.style.display='none'" class="btn btn-primary" style="margin-top:2rem;">Close</button>
+                `;
+            } else if (id === 3) {
+                html = `
+                    <h2>Professional Support</h2>
+                    <p>Consultation, training, reflective practice groups and workshops for schools, organisations and practitioners.</p>
+                    <button onclick="this.parentElement.style.display='none'" class="btn btn-primary" style="margin-top:2rem;">Close</button>
+                `;
+            }
+            
+            detail.innerHTML = html;
+            detail.style.display = 'block';
+        }
+        
+        // Form auto-save
+        const form = document.getElementById('contact-form');
+        const fields = ['name', 'preferred', 'email', 'who', 'message'];
+        
+        function saveForm() {
+            const data = {};
+            fields.forEach(field => {
+                const el = document.getElementById(field);
+                if (el) data[field] = el.value;
+            });
+            localStorage.setItem('familyFocusContactForm', JSON.stringify(data));
+        }
+        
+        function loadForm() {
+            const saved = localStorage.getItem('familyFocusContactForm');
+            if (saved) {
+                const data = JSON.parse(saved);
+                fields.forEach(field => {
+                    const el = document.getElementById(field);
+                    if (el && data[field]) el.value = data[field];
+                });
+            }
+        }
+        
+        form.addEventListener('input', saveForm);
+        
+        form.addEventListener('submit', function() {
+            localStorage.removeItem('familyFocusContactForm');
+        });
+        
+        document.querySelector('.quick-links-header').addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleQuickLinks();
+            }
+        });
+        
+        window.onload = function() {
+            const hash = window.location.hash.replace('#', '') || 'home';
+            if (['home','about','services','blog','contact'].includes(hash)) {
+                navigateTo(hash);
+            } else {
+                navigateTo('home');
+            }
+            loadForm();
+            
+            if (window.innerWidth <= 768) {
+                document.getElementById('quick-links-bar').classList.add('collapsed');
+                document.querySelector('.quick-links-header').setAttribute('aria-expanded', 'false');
+            }
+        };
+        
+        window.addEventListener('hashchange', function() {
+            const hash = window.location.hash.replace('#', '') || 'home';
+            if (['home','about','services','blog','contact'].includes(hash)) {
+                navigateTo(hash);
+            }
+        });
+    </script>
+</body>
+</html>
+Important
